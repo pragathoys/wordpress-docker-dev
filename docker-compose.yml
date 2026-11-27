@@ -25,6 +25,7 @@ services:
       - db
     volumes:
       - wp_data:/var/www/html
+      - ./uploads.ini:/usr/local/etc/php/conf.d/uploads.ini
     networks:
       - app-network      
   
